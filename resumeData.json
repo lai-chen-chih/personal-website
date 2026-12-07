@@ -415,7 +415,7 @@
     ],
     "talks":[
       {
-        "title":"Machine Learning and the Physical Sciences Workshop (ML4PS), The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)",
+        "title":"Poster Session, Machine Learning and the Physical Sciences Workshop (ML4PS), The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)",
         "location":"San Diego Convention Center, San Diego, CA, United States",
         "url":"https://ml4physicalsciences.github.io/2025/",
         "date":"Dec 6, 2025"
@@ -487,6 +487,12 @@
       }
     ],
     "present":[
+      {
+        "title":"Applied and Computational Mathematics Seminar",
+        "location":"University of South Carolina, Columbia, SC, United States",
+        "url":"https://he-siming.wixsite.com/mysite/applied-math-seminar-2026-spring",
+        "date":"Dec 4, 2026"
+      },
       {
         "title":"Research Talk",
         "location":"Georgia Southern University, Statesboro, GA, United States",
